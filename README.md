@@ -15,3 +15,9 @@ MAKEFUN_OUTPUT_DIR=out python3 main.py && cat out/entry.txt
 ```
 
 `main.py` checks that the line is one non-empty line within the contest's character limit, then writes it to `entry.txt`. It uses only the standard library.
+
+## Why this line
+
+- It is a text only a grandfather sends: a birthday wish, a group chat he did not mean to start, and the honesty of a man who no longer pretends.
+- The laugh sits in the last four words, so nothing before them gives it away.
+- Three short sentences, the way he types: one thought, send, next thought.
